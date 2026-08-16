@@ -2,6 +2,9 @@
 
 Professional Smart Money Concepts (SMC) Trading Suite for TradingView.
 
+> **NBL NIFTY SMC Visual Trading Playbook readers:** get the script and setup
+> instructions on the free access page — https://nbl1960.github.io/Superb-instructional-smc/
+
 ## Features
 
 - ✅ Institutional Supply & Demand Zones
